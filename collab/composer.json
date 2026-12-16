@@ -1,0 +1,13 @@
+{
+    "name": "talabalita/collab",
+    "description": "Talabalita digital agency web platform",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^7.5"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
